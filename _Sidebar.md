@@ -1,5 +1,5 @@
 <h1><a href='https://github.com/DongjaJ/FEDC4-5_Project_Notion_VanillaJS/wiki'>HOME</a></h1>
-
+  <h3><a href='https://github.com/DongjaJ/FEDC4-5_Project_Notion_VanillaJS/wiki/%EC%82%AC%EC%9A%A9%EB%B2%95-%EB%B0%8F-%EB%8D%B0%EB%AA%A8'>사용법 및 데모</h3>
 <h1>개발기록</h1>
    <h3>Dev report</h3>
    <ul> 
