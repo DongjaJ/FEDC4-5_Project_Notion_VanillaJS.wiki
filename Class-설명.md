@@ -1,0 +1,45 @@
+# Class Diagram
+- 구조분해 할당은 표현할 수 없는거 같아서 일단 매개변수는 모두 표기하지 않았습니다
+
+[![](https://mermaid.ink/img/pako:eNqtVl1v2jAU_StR1AfQSn8AmyZRoOIBumrwyIuJL8RrYkf2Tasq63-fE8cjdpxSseUFcs798D2-vnEVJ4JCPI2TjCi1YOQkSb7nkX7mIi8EB47Rt9-TSTQriiD-JBQuKcMguRI5BIlHgQ-i5DRIPgiBIINUnUmEqXnKMlqvRgXpLaNwT-SHNayA0DqxMdIVR3d3311PC_4UJRpTg5v3hnIV6RBu0R3CyGRD1W8N3NXB-jqEoWw-J7ktpWfQVdAhfP0c0s241RHgLN2aKWygINsyrnyeW-tohA4ZhGjHtydCkDWq-DYfWHhLMOKF_D3G8ztrG15fc_rOXVkZtH6-rHab9XK93Cwfd9ENEnkC7LA_Dr8gwUghQejDhRSF-trBFWBZjMaRC21r7xGH1-bPuENK4FoN1yHXbYhAR2M3yPJFL9y1RMiLTEdULkwobY074AyRJOlofGOwd1cZc1YqvxIDO3GOjNMNwSQF2rAOKbuIl0J3ZtVXKlzNsBpe0LZlrwms99k20q41GJD8wt4Q9caTSPB5xpLnBWTgBXL4GXWdW3gnTqcMQsya8WcXL4AvdN8txCsfUKUecNU_Kmvn4eU4nxHKC26m3Tl0P7LnYKdH1dP1__SRO52uaScFRCbpE8G0d1x6oK-Y39T15OqsYRIeQhbOdAcDB6k61LHkCTLBIwm0TOx3yva9mUfOisqDSiQ7uGhRHnTwNNDNlKmiHgIDFZhhfY2MdiBe6q9288kL7BhmMMDNhd5zz7M9V1t8y-C-RBRDp-j8TbmuHwKrbnM3kf9mjW_jHGROGNXXxCbVPsYU9I0lnuq_a3ZKcR_veW1IShRbXV08RVnCbVwWVGdur5Xx9EgypVFo5N-0F8_65_0Px74nPQ?type=png)](https://mermaid.live/edit#pako:eNqtVl1v2jAU_StR1AfQSn8AmyZRoOIBumrwyIuJL8RrYkf2Tasq63-fE8cjdpxSseUFcs798D2-vnEVJ4JCPI2TjCi1YOQkSb7nkX7mIi8EB47Rt9-TSTQriiD-JBQuKcMguRI5BIlHgQ-i5DRIPgiBIINUnUmEqXnKMlqvRgXpLaNwT-SHNayA0DqxMdIVR3d3311PC_4UJRpTg5v3hnIV6RBu0R3CyGRD1W8N3NXB-jqEoWw-J7ktpWfQVdAhfP0c0s241RHgLN2aKWygINsyrnyeW-tohA4ZhGjHtydCkDWq-DYfWHhLMOKF_D3G8ztrG15fc_rOXVkZtH6-rHab9XK93Cwfd9ENEnkC7LA_Dr8gwUghQejDhRSF-trBFWBZjMaRC21r7xGH1-bPuENK4FoN1yHXbYhAR2M3yPJFL9y1RMiLTEdULkwobY074AyRJOlofGOwd1cZc1YqvxIDO3GOjNMNwSQF2rAOKbuIl0J3ZtVXKlzNsBpe0LZlrwms99k20q41GJD8wt4Q9caTSPB5xpLnBWTgBXL4GXWdW3gnTqcMQsya8WcXL4AvdN8txCsfUKUecNU_Kmvn4eU4nxHKC26m3Tl0P7LnYKdH1dP1__SRO52uaScFRCbpE8G0d1x6oK-Y39T15OqsYRIeQhbOdAcDB6k61LHkCTLBIwm0TOx3yva9mUfOisqDSiQ7uGhRHnTwNNDNlKmiHgIDFZhhfY2MdiBe6q9288kL7BhmMMDNhd5zz7M9V1t8y-C-RBRDp-j8TbmuHwKrbnM3kf9mjW_jHGROGNXXxCbVPsYU9I0lnuq_a3ZKcR_veW1IShRbXV08RVnCbVwWVGdur5Xx9EgypVFo5N-0F8_65_0Px74nPQ)
+
+# Component
+
+## Component
+모든 컴포넌트의 부모 클래스 입니다
+
+## App
+전체 프로그램을 관리하는 클래스입니다.
+SideBar 컴포넌트와 Router class를 하위 클래스로 갖고 있습니다.
+App이 생성되면 PostListStore에 UPDATE_POST_LIST Action을 발생시켜 서버로부터 새로운 DocumentList들을 받아옵니다.
+
+## Sidebar
+모든 게시글을 보여줄 수 있는 사이드바입니다.
+서브 게시글이 있는 게시글은 드롭다운 버튼이 있으며
+제목의 여부에 따라 아이콘을 변경했습니다.
+
+## Footer
+Home, NotFound, PostEdit 페이지에서 사용하는 공통 footer, 카피라이트를 보여준다.
+
+## Home
+
+## NotFound
+홈이나 게시글 페이지와는 다른 uri를 입력하면 이동하는 페이지입니다.
+주사위를 굴리는 기능을 개발할때 css의 translate3d 속성을 이용했습니다.
+
+## PostEdit
+ 
+
+
+
+# Router
+
+
+
+# Store
+
+## Store
+
+## PostStore
+
+## PostListStore
